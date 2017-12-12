@@ -23,7 +23,7 @@ This will download the contents of the repository under a folder called `python-
 
 **NOTE: You may have to use sudo if you are using a UNIX system**
 
-This command will install all needed packages that are in `requirements.txt` file.
+This command will install all needed packages that are in `requirements.txt` file as well as copy .env-example to .env. 
 
 Once that is finished you can serve the development server by running another `craft` command:
 
