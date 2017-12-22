@@ -2,6 +2,7 @@
 
 Masonite is an exciting new framework which bases a lot of its workflow off of the [Laravel](https://laravel.com) framework and tries to be an all inclusive framework as well. Larapy includes features like:
 
+
 - A similar manual migration system
 - Stripe support out of the box 
 - Get up and going with charging users with stripe within 5 - 10 minutes
